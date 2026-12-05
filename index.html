@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>登录入口地址核对与访问排查索引</title>
+<meta name="description" content="汇总三个站点的入口地址核对与访问排查说明。">
+<link rel="canonical" href="https://www.yx2673.company/">
+<style>body{max-width:760px;margin:40px auto;padding:0 18px;font:16px/1.8 -apple-system,"Microsoft YaHei",sans-serif;color:#222}h1{font-size:24px}h2{font-size:18px;margin-top:28px}a{color:#0b62d0}</style>
+</head><body>
+<h1>登录入口地址核对与访问排查索引</h1>
+<p>汇总三个站点的入口地址核对与访问排查说明。</p>
+<p><a href="https://www.yx2673.company/">进入 yx2673</a></p>
+<h2>站点入口</h2>
+<p>yx8898：https://www.yx8898.company/　yx2673：https://www.yx2673.company/　2132027：https://www.2132027.company</p>
+<h2>排查顺序</h2>
+<p>换设备换网络 → nslookup 看解析 → curl -vI 看 TLS 与状态码 → 按 403/502 分流处理</p>
+
+<p style="margin-top:40px;color:#888;font-size:13px">本文为地址核对与访问排查说明，内容随页面版本更新。</p>
+</body></html>
